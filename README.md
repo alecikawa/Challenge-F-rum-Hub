@@ -1,6 +1,6 @@
 # Fórum Hub
 
-Fórum Hub é uma API completa para um sistema de fórum desenvolvido como projeto final da trilha **Java e Spring Framework G7** no programa Oracle Next Education (ONE), uma parceria entre a Alura Latam e a Oracle. Este projeto representa um marco importante na jornada de aprendizado e desenvolvimento Back-End.
+Fórum Hub é uma API completa para um sistema de fórum.
 
 ## 📚 Funcionalidades
 
@@ -41,7 +41,3 @@ O desenvolvimento do Fórum Hub foi baseado em tecnologias robustas e modernas p
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-
-### 🏷️ Tags
-
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `Back-End` `Inteligência Artificial` `Certificação` `Oracle Next Education` `ONE` `Alura Latam`
